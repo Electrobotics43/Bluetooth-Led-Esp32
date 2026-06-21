@@ -1,0 +1,1 @@
+This project can be done in 5 minutes, you just need ESp32 and upload code here using Arduino IDE. Then you need to Download Serial Bluetooth Terminal App from Playstore on your Mobile phone. You can create 2 buttons on this App and give them names as Blue LED ON as high and Blue LED OFF as low. In this whole project you dont need any internet or wifi. 
