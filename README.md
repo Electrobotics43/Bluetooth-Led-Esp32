@@ -1,2 +1,3 @@
+This project shown in my Youtube Short Video, link is here: https://www.youtube.com/shorts/NfKtujmQTUI /
 This project can be done in 5 minutes, you just need ESp32 and upload code here using Arduino IDE. Then you need to Download Serial Bluetooth Terminal App from Playstore on your Mobile phone. You can create 2 buttons on this App and give them names as Blue LED ON as high and Blue LED OFF as low. In this whole project you dont need any internet or wifi. Then you can turn on your mobile bluetooth and connect it with Esp32 then you can control Blue LED on Esp32 with 2 buttons from the mobile device.
 You will be needed a) Arduino IDE b) ESP32 (i used ESP32-WROOM-32) c) Mobile device 
